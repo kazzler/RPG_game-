@@ -1,0 +1,41 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/crouch/Crouch_Idle.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/crouch/Crouh_Walk.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/locomotion/Idle_Break.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/locomotion/Walk_Stop.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/locomotion/locomotion.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/ABP_rpg.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/StarterContent/Blueprints/Blueprint_Effect_Explosion.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/StarterContent/Blueprints/w.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/ThirdPerson/Input/Actions/IA_crouch.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/ThirdPerson/Input/IMC_Default.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/crouch/crouch.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/vaulting/VaultOver.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/vaulting/VaultOver_Montage.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/4/PN/2QISIGK5DJNQ05US8O8FXW.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/7/B1/P9JFRUHVUKCV6GK8YQMQQR.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/E/AT/R7BLZVAW8640IH7R5C563I.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/assasinatiions/ue4/Paired_Knife_Stealth_KidneyAndNeck_Att.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/assasinatiions/ue4/Paired_Knife_Stealth_KidneyAndNeck_Vic.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/assasinatiions/Paired_Knife_Stealth_KidneyAndNeck_Att.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/assasinatiions/Paired_Knife_Stealth_KidneyAndNeck_Vic.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/assasinatiions/Paired_Knife_Stealth_KidneyAndNeck_Att_Montage.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/blueprints/BP_dummy.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/UI/WB_assassinationprompt.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/E/CL/SBO5L725GUKCK0YYJQJNX6.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/ThirdPerson/Input/Actions/IA_vault.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/ThirdPerson/Input/Actions/IA_assassin.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/blueprints/BPI_assasination.uasset",
+				"C:/Users/arccl/OneDrive/Documents/Unreal Projects/MyProject5/Content/Characters/RPG/animations/assasinatiions/Paired_Knife_Stealth_KidneyAndNeck_Vic_Montage.uasset"
+			]
+		}
+	]
+}
